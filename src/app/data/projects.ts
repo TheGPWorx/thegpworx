@@ -301,6 +301,17 @@ export const projects: Project[] = [
     tech: ['Android', 'PHP'],
     platform: 'mobile',
     cover: img('ccam'),
+    screenshots: [
+      { src: img('ccam', '01.webp'), caption: 'Splash screen' },
+      { src: img('ccam', '02.webp'), caption: 'Login' },
+      { src: img('ccam', '03.webp'), caption: 'Subjects with their section and school year' },
+      { src: img('ccam', '04.webp'), caption: 'Attendance summary per student' },
+      { src: img('ccam', '05.webp'), caption: 'Choosing the term before checking attendance' },
+      { src: img('ccam', '06.webp'), caption: 'Student list for checking attendance' },
+      { src: img('ccam', '07.webp'), caption: 'Marking a student absent or present' },
+      { src: img('ccam', '08.webp'), caption: 'Confirming the text message to the parents of an absent student' },
+      { src: img('ccam', '09.webp'), caption: 'Change password' },
+    ],
     year: 2014,
   },
   {
