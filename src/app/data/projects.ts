@@ -195,15 +195,15 @@ export const projects: Project[] = [
   {
     slug: 'avc-reservation',
     title: "St. Michael's College AVC Reservation",
-    tagline: 'Equipment reservations for the Audio Visual Center, with dean approval and notifications.',
+    tagline: 'Equipment reservations for the Audio Visual Center, with dean approval and return tracking.',
     description: [
       "An Android app built for a client at St. Michael's College, Iligan City. AVC Reservation stands for Audio Visual Center Reservation.",
-      'Instructors browse the equipment available and submit a reservation, which waits for approval from their dean. Once approved, the app notifies the instructor that the equipment is ready for pickup at the Audio Visual Center.',
+      'Instructors browse the equipment available and submit a reservation, which waits for approval from their dean. Once approved, the reservation shows as approved in the app, and the Audio Visual Center marks the equipment as returned when it comes back.',
     ],
     highlights: [
       'Browse available equipment',
       'Dean approval workflow',
-      'Push notification on approval',
+      'Stock counts and return tracking',
     ],
     tech: ['Android', 'PHP'],
     platform: 'mobile',
@@ -222,7 +222,7 @@ export const projects: Project[] = [
       { src: img('avc-reservation', '11.webp'), caption: 'Colleges of the school' },
       { src: img('avc-reservation', '12.webp'), caption: 'User profile' },
     ],
-    year: 2014,
+    year: 2015,
   },
   {
     slug: 'dts',
