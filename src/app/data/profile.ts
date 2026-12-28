@@ -16,7 +16,7 @@ export const profile = {
     "Have a project in mind or just want to say hello? I'm always open to new ideas, opportunities and collaborations.",
   email: 'gerardpaul.labitad19@gmail.com',
   socials: [
-    { name: 'github', label: 'GitHub', url: 'https://github.com/GerardPaul' },
+    { name: 'github', label: 'GitHub', url: 'https://github.com/TheGPWorx' },
     { name: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/thegpworx/' },
     { name: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/thegpworx' },
     { name: 'instagram', label: 'Instagram', url: 'https://instagram.com/theGPWorx' },
