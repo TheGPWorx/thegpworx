@@ -11,7 +11,7 @@ The personal portfolio of Gerard Paul Labitad, a web developer from Batangas, Ph
 - **[Projects](https://thegpworx.github.io/thegpworx/projects)**: web and mobile work from 2012 to today, each with its own page. Recent ones:
   - **Pulsebar**: turns a sound recording into an audio visualizer video
   - **Compendeon**: a retro pixel-style Pokémon dex (unofficial fan project)
-  - **Lotto Lab**: PCSO lotto results, stats and line generator for Android
+  - **Lotto Lab PH**: a tap-to-generate lotto number app for Android, based on past draws
   - **OnionCam**: an Android camera for stop-motion animation
   - **Pocketeer**: a budget and expense tracker for iOS and Android
 - **[Pulsebar web tool](https://thegpworx.github.io/thegpworx/tools/pulsebar)**: makes an MP4 from a recording of up to 2 minutes, right in the browser. Nothing is uploaded. Export needs a recent Chrome, Edge or Safari.
