@@ -21,7 +21,8 @@
               "src/assets",
               { "glob": "**/*", "input": "src/onioncam", "output": "onioncam" },
               { "glob": "**/*", "input": "src/pulsebar", "output": "pulsebar" },
-              { "glob": "**/*", "input": "src/lottolabph", "output": "lottolabph" }
+              { "glob": "**/*", "input": "src/lottolabph", "output": "lottolabph" },
+              { "glob": "**/*", "input": "src/pocketeer", "output": "pocketeer" }
             ],
             "styles": [
               "src/styles.css"
