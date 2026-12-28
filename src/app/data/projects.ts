@@ -190,6 +190,17 @@ export const projects: Project[] = [
     tech: ['Android', 'PHP'],
     platform: 'mobile',
     cover: img('mopac'),
+    screenshots: [
+      { src: img('mopac', '01.webp'), caption: 'Splash screen' },
+      { src: img('mopac', '02.webp'), caption: 'Home with the search box, how to use it and library hours' },
+      { src: img('mopac', '03.webp'), caption: 'Search results with books and journals' },
+      { src: img('mopac', '04.webp'), caption: 'Book details' },
+      { src: img('mopac', '05.webp'), caption: 'Availability of each copy, with its library section and status' },
+      { src: img('mopac', '06.webp'), caption: 'Journal details' },
+      { src: img('mopac', '07.webp'), caption: 'Settings' },
+      { src: img('mopac', '08.webp'), caption: 'About dialog' },
+      { src: img('mopac', '09.webp'), caption: 'Recent searches, saved on the phone' },
+    ],
     year: 2015,
   },
   {
