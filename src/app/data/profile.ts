@@ -1,4 +1,4 @@
-export type SocialName = 'email' | 'github' | 'linkedin' | 'facebook' | 'instagram' | 'youtube';
+export type SocialName = 'email' | 'github' | 'linkedin' | 'facebook' | 'instagram' | 'x' | 'youtube';
 
 export const profile = {
   name: 'Gerard Paul Labitad',
@@ -20,6 +20,7 @@ export const profile = {
     { name: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/thegpworx/' },
     { name: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/thegpworx' },
     { name: 'instagram', label: 'Instagram', url: 'https://instagram.com/theGPWorx' },
+    { name: 'x', label: 'X', url: 'https://x.com/theGPWorx' },
     { name: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/@TheGPWorx' },
   ] as { name: SocialName; label: string; url: string }[],
 };
