@@ -19,6 +19,7 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/assets",
+              { "glob": "**/*", "input": "src/onionlens", "output": "onionlens" },
               { "glob": "**/*", "input": "src/onioncam", "output": "onioncam" },
               { "glob": "**/*", "input": "src/pulsebar", "output": "pulsebar" },
               { "glob": "**/*", "input": "src/lottolabph", "output": "lottolabph" },

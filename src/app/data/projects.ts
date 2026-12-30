@@ -126,12 +126,12 @@ export const projects: Project[] = [
     year: 2026,
   },
   {
-    slug: 'onioncam',
+    slug: 'onionlens',
     title: 'OnionLens',
     tagline: 'An Android camera for stop-motion animation, with onion skinning over the live view.',
     description: [
       'OnionLens is an Android camera made for stop-motion animation. It lays your previous frames over the live camera view (onion skinning) so you can line up each new shot.',
-      'Frames are kept in projects with a frame strip for inserting, moving, retaking or deleting shots. Play the animation back at 6–24 fps, then export the frames or an MP4.',
+      'Frames are kept in projects with a frame strip for inserting, moving, retaking or deleting shots. Play the animation back at 6–60 fps, then export the frames or an MP4.',
     ],
     highlights: [
       'Onion skin of up to 3 past frames, with opacity, tint and a difference view',
@@ -142,11 +142,11 @@ export const projects: Project[] = [
     ],
     tech: ['Android', 'Kotlin'],
     platform: 'mobile',
-    cover: img('onioncam', '02.jpg'),
+    cover: img('onionlens', '02.jpg'),
     screenshots: [
-      { src: img('onioncam', '01.jpg'), caption: 'Projects list with a stop-motion project' },
-      { src: img('onioncam', '02.jpg'), caption: 'Camera view with the onion skin, frame strip and overlay controls' },
-      { src: img('onioncam', '03.jpg'), caption: 'Playing back the animation at 12 fps' },
+      { src: img('onionlens', '01.jpg'), caption: 'Projects list with a stop-motion project' },
+      { src: img('onionlens', '02.jpg'), caption: 'Camera view with the onion skin, frame strip and overlay controls' },
+      { src: img('onionlens', '03.jpg'), caption: 'Playing back the animation at 12 fps' },
     ],
     year: 2026,
   },

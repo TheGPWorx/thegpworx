@@ -15,7 +15,7 @@ The personal portfolio of Gerard Paul Labitad, a web developer from Batangas, Ph
   - **OnionLens**: an Android camera for stop-motion animation
   - **Pocketeer**: a budget and expense tracker for iOS and Android
 - **[Pulsebar web tool](https://thegpworx.github.io/thegpworx/tools/pulsebar)**: makes an MP4 from a recording of up to 2 minutes, right in the browser. Nothing is uploaded. Export needs a recent Chrome, Edge or Safari.
-- **App privacy policies**: [Pulsebar](https://thegpworx.github.io/thegpworx/pulsebar/privacy/), [OnionLens](https://thegpworx.github.io/thegpworx/onioncam/privacy/), [Lotto Lab PH](https://thegpworx.github.io/thegpworx/lottolabph/privacy/) and [Pocketeer](https://thegpworx.github.io/thegpworx/pocketeer/privacy/) (with [terms](https://thegpworx.github.io/thegpworx/pocketeer/terms/)).
+- **App privacy policies**: [Pulsebar](https://thegpworx.github.io/thegpworx/pulsebar/privacy/), [OnionLens](https://thegpworx.github.io/thegpworx/onionlens/privacy/), [Lotto Lab PH](https://thegpworx.github.io/thegpworx/lottolabph/privacy/) and [Pocketeer](https://thegpworx.github.io/thegpworx/pocketeer/privacy/) (with [terms](https://thegpworx.github.io/thegpworx/pocketeer/terms/)).
 
 ## Built with
 
@@ -52,7 +52,7 @@ src/app/
   shared/    components used by more than one page
   tools/     interactive tools, one folder each
 src/assets/images/projects/<slug>/       screenshots for each project
-src/{pulsebar,onioncam,lottolabph,pocketeer}/  static privacy policy and terms pages
+src/{pulsebar,onionlens,lottolabph,pocketeer}/  static privacy policy and terms pages
 ```
 
 To add a project, add an entry to `src/app/data/projects.ts` and put its screenshots in `src/assets/images/projects/<slug>/`.
