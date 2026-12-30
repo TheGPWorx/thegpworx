@@ -127,10 +127,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'onioncam',
-    title: 'OnionCam',
+    title: 'OnionLens',
     tagline: 'An Android camera for stop-motion animation, with onion skinning over the live view.',
     description: [
-      'OnionCam is an Android camera made for stop-motion animation. It lays your previous frames over the live camera view (onion skinning) so you can line up each new shot.',
+      'OnionLens is an Android camera made for stop-motion animation. It lays your previous frames over the live camera view (onion skinning) so you can line up each new shot.',
       'Frames are kept in projects with a frame strip for inserting, moving, retaking or deleting shots. Play the animation back at 6–24 fps, then export the frames or an MP4.',
     ],
     highlights: [

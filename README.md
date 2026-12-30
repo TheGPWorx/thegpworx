@@ -12,10 +12,10 @@ The personal portfolio of Gerard Paul Labitad, a web developer from Batangas, Ph
   - **Pulsebar**: turns a sound recording into an audio visualizer video
   - **Compendeon**: a retro pixel-style Pokémon dex (unofficial fan project)
   - **Lotto Lab PH**: a tap-to-generate lotto number app for Android, based on past draws
-  - **OnionCam**: an Android camera for stop-motion animation
+  - **OnionLens**: an Android camera for stop-motion animation
   - **Pocketeer**: a budget and expense tracker for iOS and Android
 - **[Pulsebar web tool](https://thegpworx.github.io/thegpworx/tools/pulsebar)**: makes an MP4 from a recording of up to 2 minutes, right in the browser. Nothing is uploaded. Export needs a recent Chrome, Edge or Safari.
-- **App privacy policies**: [Pulsebar](https://thegpworx.github.io/thegpworx/pulsebar/privacy/), [OnionCam](https://thegpworx.github.io/thegpworx/onioncam/privacy/), [Lotto Lab PH](https://thegpworx.github.io/thegpworx/lottolabph/privacy/) and [Pocketeer](https://thegpworx.github.io/thegpworx/pocketeer/privacy/) (with [terms](https://thegpworx.github.io/thegpworx/pocketeer/terms/)).
+- **App privacy policies**: [Pulsebar](https://thegpworx.github.io/thegpworx/pulsebar/privacy/), [OnionLens](https://thegpworx.github.io/thegpworx/onioncam/privacy/), [Lotto Lab PH](https://thegpworx.github.io/thegpworx/lottolabph/privacy/) and [Pocketeer](https://thegpworx.github.io/thegpworx/pocketeer/privacy/) (with [terms](https://thegpworx.github.io/thegpworx/pocketeer/terms/)).
 
 ## Built with
 
